@@ -1,0 +1,47 @@
+.item-count {
+  background-color: #F5F5F5;
+  width: 153px;
+  height: 40px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.btn-substact { 
+  color: black;
+  background-color: #f5f5f5;
+  border: none;
+  width: 51px;
+  
+}
+
+.btn-add {
+  border: none;
+  background-color: #f5f5f5;
+  height: 40px;
+  border-radius: 14px;
+  width: 51px;
+}
+
+.counter {
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+}
+
+.btn-primary-addcart {
+    background-color: #0a82fa;
+    border-radius: 14px;
+    width: 72px;
+    height: 40px;
+    border: none;
+    padding: 5px;
+    align-items: center;
+}
+
+.item-container{
+    display: flex;
+    gap: 10px;
+    margin-left: 21px;
+    margin-right: 21px;
+}
